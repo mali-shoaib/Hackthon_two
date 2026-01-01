@@ -1,0 +1,2 @@
+# Python dependencies for Todo Basic Level
+pytest>=7.4.0
